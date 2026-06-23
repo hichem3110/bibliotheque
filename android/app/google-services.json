@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1064339577566",
+    "project_id": "projet-bibliotheque-2f61b",
+    "storage_bucket": "projet-bibliotheque-2f61b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1064339577566:android:d35662ec2a4f0f112c004f",
+        "android_client_info": {
+          "package_name": "bibliotheque.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCknzV9q7qFyElaBJ09gzYyYN9Z2dR-nUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1064339577566:android:8592124498c69e322c004f",
+        "android_client_info": {
+          "package_name": "com.example.bibliotheque"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCknzV9q7qFyElaBJ09gzYyYN9Z2dR-nUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
